@@ -12,3 +12,5 @@ manual/libcaf_core
 manual/libcaf_io
 manual/libcaf_net
 manual/libcaf_openssl
+
+compile_commands.json
